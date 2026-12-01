@@ -21,11 +21,11 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(n)
 
-### Accepted Solutions (2)
+### Accepted Solutions (3)
 
 #### Solution 1 (Java)
 
-- **Submitted:** 2026-11-26 21:11:49
+- **Submitted:** 2026-12-01 22:05:43
 - **Status:** Correct
 - **Marks:** 0
 
@@ -44,6 +44,25 @@ class Solution {
 
 #### Solution 2 (Java)
 
+- **Submitted:** 2026-11-26 21:11:49
+- **Status:** Correct
+- **Marks:** 0
+
+```java
+class Solution {
+    public void printNos(int n) {
+        // code here
+        if(n == 0) return;
+        
+        System.out.print(n + " ");
+        printNos(n-1);
+
+    }
+}
+```
+
+#### Solution 3 (Java)
+
 - **Submitted:** 2026-10-20 11:42:55
 - **Status:** Correct
 - **Marks:** 1
@@ -61,4 +80,4 @@ class Solution {
 }
 ```
 
-*Generated on: 11/26/2026, 9:12:18 PM*
+*Generated on: 12/1/2026, 10:06:13 PM*
