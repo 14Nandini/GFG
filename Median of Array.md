@@ -1,6 +1,6 @@
 ## 01. Median of Array
 
-The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/find-the-median0527/1)
+The problem can be found at the following link: [Question Link](https://www.geeksforgeeks.org/problems/find-the-median0527/1?source=explore)
 
 ### Problem Description
 
@@ -33,9 +33,31 @@ arr[] = [56, 67, 30, 79]
 - **Expected Time Complexity:** O(n log n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (Java)
+
+- **Submitted:** 2026-12-13 21:16:28
+- **Status:** Correct
+- **Marks:** 0
+
+```java
+class Solution {
+	public double findMedian(int[] arr) {
+		// Code here.
+		Arrays.sort(arr);
+		int n = arr.length;
+		if (n % 2 != 0) {
+			return arr[n / 2];
+		}
+		else {
+			return (arr[n / 2 - 1] + arr[n / 2]) / 2.0;
+		}
+	}
+}
+```
+
+#### Solution 2 (Java)
 
 - **Submitted:** 2026-10-16 20:09:53
 - **Status:** Correct
@@ -57,4 +79,4 @@ class Solution {
 }
 ```
 
-*Generated on: 10/16/2026, 8:10:34 PM*
+*Generated on: 12/13/2026, 9:17:02 PM*
