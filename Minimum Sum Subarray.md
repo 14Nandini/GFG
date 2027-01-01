@@ -21,9 +21,35 @@ The problem can be found at the following link: [Question Link](https://www.geek
 - **Expected Time Complexity:** O(n)
 - **Expected Auxiliary Space Complexity:** O(1)
 
-### Accepted Solutions (1)
+### Accepted Solutions (2)
 
 #### Solution 1 (Java)
+
+- **Submitted:** 2027-01-01 18:55:05
+- **Status:** Correct
+- **Marks:** 0
+
+```java
+class Solution {
+	public int minSubarraySum(int[] arr) {
+		// code here
+		int minSum = arr[0];
+		int currSum = arr[0];
+		
+		for (int i = 1; i < arr.length; i++) {
+		    
+			if (currSum > 0) currSum = arr[i];
+			else currSum += arr[i];
+			
+			if (currSum < minSum) minSum = currSum;
+		}
+		
+		return minSum;
+	}
+}
+```
+
+#### Solution 2 (Java)
 
 - **Submitted:** 2026-10-21 19:43:44
 - **Status:** Correct
@@ -49,4 +75,4 @@ class Solution {
 }
 ```
 
-*Generated on: 10/21/2026, 7:44:16 PM*
+*Generated on: 1/1/2027, 6:55:36 PM*
